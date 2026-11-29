@@ -9,6 +9,7 @@ public class RisingEnvironment : MonoBehaviour
 
     [Header("Player")]
     public GameObject player;
+    private Rigidbody rb; 
 
     public GameObject TopLevel;
     public GameObject BottomLevel;
@@ -90,6 +91,7 @@ public class RisingEnvironment : MonoBehaviour
         //DontDestroyOnLoad(gameObject);
 
         player = GameObject.FindGameObjectWithTag("Player");
+        rb = player.GetComponent<Rigidbody>();
 
         DemonCount = transform.GetChild(0).childCount;
         UpdateDemonList();
@@ -375,17 +377,15 @@ public class RisingEnvironment : MonoBehaviour
 
     public void BoostPlayer(float playerBoostForce, Vector3 demonPos)
     {
-        if (player.TryGetComponent(out Rigidbody rb))
-        {
-            // nur ein Runterfallen abfangen, vorhandenen Aufwaertsschwung behalten
-            if (rb.linearVelocity.y < 0f)
-                rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
+        // nur ein Runterfallen abfangen, vorhandenen Aufwaertsschwung behalten
+        if (rb.linearVelocity.y < 0f)
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
 
-            playerBoostForce += (Vector3.Distance(player.transform.position, demonPos)*2) * distanceBoost; //Distance Boost addieren
-            playerBoostForce = playerBoostForce * flyingBoost * playerBoostFactor; //Flying Boost multi
+        playerBoostForce += (Vector3.Distance(player.transform.position, demonPos) * 2) * distanceBoost; //Distance Boost addieren
+        playerBoostForce = playerBoostForce * flyingBoost * playerBoostFactor; //Flying Boost multi
 
-            rb.AddForce(Vector3.up * playerBoostForce, ForceMode.Impulse);
-        }
+        rb.AddForce(Vector3.up * playerBoostForce, ForceMode.Impulse);
+        
     }
 
     public void StageBoost(float playerBoostForce)

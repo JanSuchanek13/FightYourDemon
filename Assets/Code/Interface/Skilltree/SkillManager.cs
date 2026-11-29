@@ -80,6 +80,9 @@ public class SkillManager : MonoBehaviour
             case PlayerSkills.SkillType.BombDemon_1:
                 RisingEnvironment.Instance.AddSpawnChance(DestructibleCrate.demonClass.BombDemon, ConfigSkills.Instance.BombDemon_1_Value);
                 break;
+            case PlayerSkills.SkillType.FallMoney_1:
+                FallMoneyWhenEmpty.Instance.Activate();
+                break;
         }
     }
 

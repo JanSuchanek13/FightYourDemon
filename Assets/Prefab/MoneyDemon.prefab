@@ -585,7 +585,7 @@ MonoBehaviour:
   health: 0
   maxhealth: 50
   playerBoostForce: 7
-  moneyValue: 10
+  moneyValue: 20
   bulletValue: 0
   stage2healthMulti: 3.3
   stage3healthMulti: 6.6

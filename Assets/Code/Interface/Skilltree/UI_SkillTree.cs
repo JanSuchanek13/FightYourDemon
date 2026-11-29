@@ -88,24 +88,24 @@ public class UI_SkillTree : MonoBehaviour
                 stat2 = () => (RisingEnvironment.Instance.spawnRate + ConfigSkills.Instance.Demon_2_Value + "/sec").ToString() },
 
             new SkillUI { type = PlayerSkills.SkillType.BulletDemon_1,
-                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BulletDemon) + "%").ToString(),
-                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BulletDemon) + ConfigSkills.Instance.BulletDemon_1_Value *prozentCalculationFactor + "%").ToString() },
+                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BulletDemon) *prozentCalculationFactor + "%").ToString(),
+                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BulletDemon) *prozentCalculationFactor + ConfigSkills.Instance.BulletDemon_1_Value *prozentCalculationFactor + "%").ToString() },
 
             new SkillUI { type = PlayerSkills.SkillType.BulletDemon_2,
-                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BulletDemon) + "%").ToString(),
-                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BulletDemon) + ConfigSkills.Instance.BulletDemon_2_Value *prozentCalculationFactor + "%").ToString() },
+                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BulletDemon) *prozentCalculationFactor + "%").ToString(),
+                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BulletDemon) *prozentCalculationFactor + ConfigSkills.Instance.BulletDemon_2_Value *prozentCalculationFactor + "%").ToString() },
 
             new SkillUI { type = PlayerSkills.SkillType.OrbitDemon_1,
-                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.OrbitDemon) + "%").ToString(),
-                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.OrbitDemon) + ConfigSkills.Instance.OrbitDemon_1_Value *prozentCalculationFactor + "%").ToString() },
+                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.OrbitDemon) *prozentCalculationFactor + "%").ToString(),
+                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.OrbitDemon) *prozentCalculationFactor + ConfigSkills.Instance.OrbitDemon_1_Value *prozentCalculationFactor + "%").ToString() },
 
             new SkillUI { type = PlayerSkills.SkillType.MoneyDemon_1,
-                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.MoneyDemon) + "%").ToString(),
-                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.MoneyDemon) + ConfigSkills.Instance.MoneyDemon_1_Value *prozentCalculationFactor + "%").ToString() },
+                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.MoneyDemon) *prozentCalculationFactor + "%").ToString(),
+                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.MoneyDemon) *prozentCalculationFactor + ConfigSkills.Instance.MoneyDemon_1_Value *prozentCalculationFactor + "%").ToString() },
 
             new SkillUI { type = PlayerSkills.SkillType.MoneyDemon_2,
-                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.MoneyDemon) + "%").ToString(),
-                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.MoneyDemon) + ConfigSkills.Instance.MoneyDemon_2_Value *prozentCalculationFactor + "%").ToString() },
+                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.MoneyDemon) *prozentCalculationFactor + "%").ToString(),
+                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.MoneyDemon) *prozentCalculationFactor + ConfigSkills.Instance.MoneyDemon_2_Value *prozentCalculationFactor + "%").ToString() },
 
             new SkillUI { type = PlayerSkills.SkillType.DistanceBoost_1,
                 stat1 = () => RisingEnvironment.Instance.distanceBoost.ToString(),
@@ -120,12 +120,16 @@ public class UI_SkillTree : MonoBehaviour
                 stat2 = () => (RisingEnvironment.Instance.spawnRate + ConfigSkills.Instance.Demon_3_Value + "/sec").ToString() },
 
             new SkillUI { type = PlayerSkills.SkillType.SplitDemon_1,
-                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.SplitDemon) + "%").ToString(),
-                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.SplitDemon) + ConfigSkills.Instance.SplitDemon_1_Value *prozentCalculationFactor + "%").ToString() },
+                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.SplitDemon) *prozentCalculationFactor + "%").ToString(),
+                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.SplitDemon) *prozentCalculationFactor + ConfigSkills.Instance.SplitDemon_1_Value *prozentCalculationFactor + "%").ToString() },
 
             new SkillUI { type = PlayerSkills.SkillType.BombDemon_1,
-                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BombDemon) + "%").ToString(),
-                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BombDemon) + ConfigSkills.Instance.BombDemon_1_Value *prozentCalculationFactor + "%").ToString() },
+                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BombDemon) *prozentCalculationFactor + "%").ToString(),
+                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.BombDemon) *prozentCalculationFactor + ConfigSkills.Instance.BombDemon_1_Value *prozentCalculationFactor + "%").ToString() },
+
+            new SkillUI { type = PlayerSkills.SkillType.FallMoney_1,
+                stat1 = () => "0 /Meter",
+                stat2 = () => "1 /Meter" },
         };
 
         foreach (var s in skills)

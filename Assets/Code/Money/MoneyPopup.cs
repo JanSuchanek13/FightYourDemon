@@ -12,18 +12,24 @@ public class MoneyPopup : MonoBehaviour
     [SerializeField] private float popScale = 1.4f;
     [SerializeField] private float popReturnSpeed = 8f;
 
-    private float _timer;
+    private Transform _transform;
     private Vector3 _baseScale;
+    private float _timer;
     private Action<MoneyPopup> _onDone;
+
+    void Awake()
+    {
+        _transform = transform;
+        _baseScale = _transform.localScale; // einmalig, Originalgröße
+    }
 
     public void Show(int amount, Action<MoneyPopup> onDone)
     {
         _onDone = onDone;
-        _baseScale = transform.localScale;
 
         text.text = "+" + amount;
         canvasGroup.alpha = 1f;
-        transform.localScale = _baseScale * popScale; // aufpoppen
+        _transform.localScale = _baseScale * popScale; // aufpoppen
         _timer = lifetime;
 
         gameObject.SetActive(true);
@@ -31,17 +37,22 @@ public class MoneyPopup : MonoBehaviour
 
     void Update()
     {
-        // Scale sanft zurueck
-        transform.localScale = Vector3.Lerp(transform.localScale, _baseScale,
-                                            Time.deltaTime * popReturnSpeed);
+        float dt = Time.deltaTime;
 
-        _timer -= Time.deltaTime;
+        // Scale sanft zurück
+        _transform.localScale = Vector3.Lerp(_transform.localScale, _baseScale, dt * popReturnSpeed);
+
+        _timer -= dt;
 
         // die letzten Sekunden ausfaden
         if (_timer <= fadeTime)
             canvasGroup.alpha = Mathf.Clamp01(_timer / fadeTime);
 
-        if (_timer <= 0f)
-            _onDone?.Invoke(this); // Manager benachrichtigen
+        if (_timer <= 0f && _onDone != null)
+        {
+            Action<MoneyPopup> done = _onDone;
+            _onDone = null;   // verhindert mehrfaches Zurückgeben im selben Zustand
+            done(this);
+        }
     }
 }

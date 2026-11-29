@@ -33,7 +33,8 @@ public class PlayerSkills
         FlyingBoost_1,
         Demon_3,
         SplitDemon_1,
-        BombDemon_1
+        BombDemon_1,
+        FallMoney_1
     }
 
     private List<SkillType> unlockedSkillTypeList;
@@ -82,7 +83,7 @@ public class PlayerSkills
     {
         switch (skillType)
         {
-            case SkillType.DamageAdd_1:
+            case SkillType.MagazineMulti_1:
                 return SkillType.Reload_1;
 
             case SkillType.DamageAdd_2:
@@ -94,7 +95,7 @@ public class PlayerSkills
             case SkillType.AmmoAdd_2:
                 return SkillType.AmmoAdd_1;
 
-            case SkillType.MagazineMulti_1:
+            case SkillType.Reload_1:
                 return SkillType.DamageAdd_1;
 
             case SkillType.Demon_2:
@@ -109,7 +110,7 @@ public class PlayerSkills
             case SkillType.OrbitDemon_1:
                 return SkillType.Demon_1;
 
-            case SkillType.MoneyDemon_1:
+            case SkillType.SplitDemon_1:
                 return SkillType.Demon_1;
 
             case SkillType.MoneyDemon_2:
@@ -119,16 +120,22 @@ public class PlayerSkills
                 return SkillType.FlyingBoost_1;
 
             case SkillType.PiercingShot:
-                return SkillType.Reload_1;
+                return SkillType.DamageAdd_1;
 
             case SkillType.Demon_3:
                 return SkillType.Demon_2;
 
-            case SkillType.SplitDemon_1:
+            case SkillType.MoneyDemon_1:
                 return SkillType.Demon_2;
 
             case SkillType.BombDemon_1:
                 return SkillType.Demon_3;
+
+            case SkillType.FullAuto:
+                return SkillType.Reload_1;
+
+            case SkillType.FallMoney_1:
+                return SkillType.FlyingBoost_1;
 
         }
         return SkillType.None;

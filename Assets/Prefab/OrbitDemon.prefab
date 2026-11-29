@@ -67,7 +67,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3007311308242910510, guid: 67231885510e3574f87e891858d31992, type: 3}
       propertyPath: moneyValue
-      value: 2
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 3007311308242910510, guid: 67231885510e3574f87e891858d31992, type: 3}
       propertyPath: _demonClass

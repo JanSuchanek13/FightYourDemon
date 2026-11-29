@@ -4,7 +4,7 @@ public class ConfigSkills : MonoBehaviour
 {
     public static ConfigSkills Instance;
 
-    public int DamageAdd_1_Price = 8;
+    public int DamageAdd_1_Price = 1;
     public string DamageAdd_1_Name = "Add Damage";
     public string DamageAdd_1_Desc = "Increasing the Weapon Damage";
     public int DamageAdd_1_Value = 20;
@@ -19,12 +19,12 @@ public class ConfigSkills : MonoBehaviour
     public string MagazineMulti_1_Desc = "Increasing the Weapon Magazine";
     public int MagazineMulti_1_Value = 1;
 
-    public int AmmoAdd_1_Price = 8;
+    public int AmmoAdd_1_Price = 15;
     public string AmmoAdd_1_Name = "Add Ammo";
     public string AmmoAdd_1_Desc = "Increasing the Ammo";
     public int AmmoAdd_1_Value = 20;
 
-    public int AmmoAdd_2_Price = 50;
+    public int AmmoAdd_2_Price = 300;
     public string AmmoAdd_2_Name = "Add Ammo";
     public string AmmoAdd_2_Desc = "Increasing the Ammo";
     public int AmmoAdd_2_Value = 20;
@@ -34,22 +34,22 @@ public class ConfigSkills : MonoBehaviour
     public string Reload_1_Desc = "Decreasing the Reload Time";
     public float Reload_1_Value = 1f;
 
-    public int FullAuto_Price = 10;
+    public int FullAuto_Price = 300;
     public string FullAuto_Name = "Full Auto";
     public string FullAuto_Desc = "Changing the Weapon Firetyp to FullAuto";
     public int FullAuto_Value = 99;
 
-    public int PiercingShot_Price = 200; 
+    public int PiercingShot_Price = 100; 
     public string PiercingShot_Name = "Piercing Shot";
     public string PiercingShot_Desc = "Bullets pass through Demons and strike the targets behind it";
     public int PiercingShot_Value = 99;
 
-    public int Demon_1_Price = 5;
+    public int Demon_1_Price = 8;
     public string Demon_1_Name = "Demon Spawnrate";
     public string Demon_1_Desc = "Increasing the Demon Spawnrate";
     public int Demon_1_Value = 1;
 
-    public int Demon_2_Price = 300;
+    public int Demon_2_Price = 100;
     public string Demon_2_Name = "Demon Spawnrate";
     public string Demon_2_Desc = "Increasing the Demon Spawnrate";
     public int Demon_2_Value = 1;
@@ -64,17 +64,17 @@ public class ConfigSkills : MonoBehaviour
     public string BulletDemon_2_Desc = "Increasing the Military Demon Spawnchance";
     public float BulletDemon_2_Value = 0.01f;
 
-    public int OrbitDemon_1_Price = 30;
+    public int OrbitDemon_1_Price = 15;
     public string OrbitDemon_1_Name = "Planet Demon";
     public string OrbitDemon_1_Desc = "Increasing the Planet Demon Spawnchance";
     public float OrbitDemon_1_Value = 0.05f;
 
-    public int MoneyDemon_1_Price = 80;
+    public int MoneyDemon_1_Price = 500;
     public string MoneyDemon_1_Name = "Business Demon";
     public string MoneyDemon_1_Desc = "Increasing the Business Demon Spawnchance";
     public float MoneyDemon_1_Value = 0.01f;
 
-    public int MoneyDemon_2_Price = 100;
+    public int MoneyDemon_2_Price = 1000;
     public string MoneyDemon_2_Name = "Business Demon";
     public string MoneyDemon_2_Desc = "Increasing the Business Demon Spawnchance";
     public float MoneyDemon_2_Value = 0.01f;
@@ -84,25 +84,30 @@ public class ConfigSkills : MonoBehaviour
     public string DistanceBoost_1_Desc = "Additional boost if the target is farther away";
     public float DistanceBoost_1_Value = 0.1f;
 
-    public int FlyingBoost_1_Price = 1;
+    public int FlyingBoost_1_Price = 15;
     public string FlyingBoost_1_Name = "Boost per Kill";
     public string FlyingBoost_1_Desc = "Additional boost when an enemy ist killed";
-    public float FlyingBoost_1_Value = 0.5f;
+    public float FlyingBoost_1_Value = 2f;
 
     public int Demon_3_Price = 300;
     public string Demon_3_Name = "Demon Spawnrate";
     public string Demon_3_Desc = "Increasing the Demon Spawnrate";
     public int Demon_3_Value = 1;
 
-    public int SplitDemon_1_Price = 300;
+    public int SplitDemon_1_Price = 45;
     public string SplitDemon_1_Name = "Split Demon";
     public string SplitDemon_1_Desc = "Increasing the Split Demon Spawnchance";
     public float SplitDemon_1_Value = 0.05f;
 
-    public int BombDemon_1_Price = 300;
+    public int BombDemon_1_Price = 1000;
     public string BombDemon_1_Name = "Bomb Demon";
     public string BombDemon_1_Desc = "Increasing the Bomb Demon Spawnchance";
     public float BombDemon_1_Value = 0.05f;
+
+    public int FallMoney_1_Price = 150;
+    public string FallMoney_1_Name = "Altitude Money";
+    public string FallMoney_1_Desc = "Money for every meter you fall after the magazine is empty";
+    public int FallMoney_1_Value = 99;
 
 
     private void Awake()
@@ -150,6 +155,7 @@ public class ConfigSkills : MonoBehaviour
             case PlayerSkills.SkillType.Demon_3: return Demon_3_Price;
             case PlayerSkills.SkillType.SplitDemon_1: return SplitDemon_1_Price;
             case PlayerSkills.SkillType.BombDemon_1: return BombDemon_1_Price;
+            case PlayerSkills.SkillType.FallMoney_1: return FallMoney_1_Price;
             default: return -1;
         }
     }
@@ -178,6 +184,7 @@ public class ConfigSkills : MonoBehaviour
             case PlayerSkills.SkillType.Demon_3: return Demon_3_Name;
             case PlayerSkills.SkillType.SplitDemon_1: return SplitDemon_1_Name;
             case PlayerSkills.SkillType.BombDemon_1: return BombDemon_1_Name;
+            case PlayerSkills.SkillType.FallMoney_1: return FallMoney_1_Name;
             default: return ("");
         }
     }
@@ -206,6 +213,7 @@ public class ConfigSkills : MonoBehaviour
             case PlayerSkills.SkillType.Demon_3: return Demon_3_Desc;
             case PlayerSkills.SkillType.SplitDemon_1: return SplitDemon_1_Desc;
             case PlayerSkills.SkillType.BombDemon_1: return BombDemon_1_Desc;
+            case PlayerSkills.SkillType.FallMoney_1: return FallMoney_1_Desc;
             default: return ("");
         }
     }

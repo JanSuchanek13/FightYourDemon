@@ -22,12 +22,12 @@ public class ConfigSkills : MonoBehaviour
     public int AmmoAdd_1_Price = 15;
     public string AmmoAdd_1_Name = "Add Ammo";
     public string AmmoAdd_1_Desc = "Increasing the Ammo";
-    public int AmmoAdd_1_Value = 20;
+    public int AmmoAdd_1_Value = 30;
 
     public int AmmoAdd_2_Price = 300;
     public string AmmoAdd_2_Name = "Add Ammo";
     public string AmmoAdd_2_Desc = "Increasing the Ammo";
-    public int AmmoAdd_2_Value = 20;
+    public int AmmoAdd_2_Value = 50;
 
     public int Reload_1_Price = 3;
     public string Reload_1_Name = "Reload";
@@ -52,7 +52,7 @@ public class ConfigSkills : MonoBehaviour
     public int Demon_2_Price = 100;
     public string Demon_2_Name = "Demon Spawnrate";
     public string Demon_2_Desc = "Increasing the Demon Spawnrate";
-    public int Demon_2_Value = 1;
+    public int Demon_2_Value = 2;
 
     public int BulletDemon_1_Price = 500;
     public string BulletDemon_1_Name = "Military Demon";
@@ -92,7 +92,7 @@ public class ConfigSkills : MonoBehaviour
     public int Demon_3_Price = 300;
     public string Demon_3_Name = "Demon Spawnrate";
     public string Demon_3_Desc = "Increasing the Demon Spawnrate";
-    public int Demon_3_Value = 1;
+    public int Demon_3_Value = 10;
 
     public int SplitDemon_1_Price = 45;
     public string SplitDemon_1_Name = "Split Demon";

@@ -400,7 +400,6 @@ public class RisingEnvironment : MonoBehaviour
                 break;
         }
 
-        rb.AddForce(Vector3.up * playerBoostForce, ForceMode.Impulse);
         
     }
 

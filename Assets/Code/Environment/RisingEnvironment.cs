@@ -384,8 +384,35 @@ public class RisingEnvironment : MonoBehaviour
         playerBoostForce += (Vector3.Distance(player.transform.position, demonPos) * 2) * distanceBoost; //Distance Boost addieren
         playerBoostForce = playerBoostForce * flyingBoost * playerBoostFactor; //Flying Boost multi
 
+        switch (currentStage)
+        {
+            case 1: rb.AddForce(Vector3.up * playerBoostForce, ForceMode.Impulse);
+                break;
+            case 2: rb.AddForce(Vector3.up * playerBoostForce *0.9f, ForceMode.Impulse);
+                break;
+            case 3:
+                rb.AddForce(Vector3.up * playerBoostForce * 0.2f, ForceMode.Impulse);
+                break;
+            case 4:
+                rb.AddForce(Vector3.up * playerBoostForce * 0.1f, ForceMode.Impulse);
+                break;
+            default:
+                break;
+        }
+
         rb.AddForce(Vector3.up * playerBoostForce, ForceMode.Impulse);
         
+    }
+
+    public void BoostPlayerDelayed(float playerBoostForce, Vector3 demonPos)
+    {
+        StartCoroutine(BoostDelayedRoutine(playerBoostForce, demonPos));
+    }
+
+    private IEnumerator BoostDelayedRoutine(float playerBoostForce, Vector3 demonPos)
+    {
+        yield return new WaitForSeconds(1.5f);
+        BoostPlayer(playerBoostForce, demonPos);
     }
 
     public void StageBoost(float playerBoostForce)

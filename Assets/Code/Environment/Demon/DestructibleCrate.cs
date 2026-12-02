@@ -177,7 +177,7 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
         AudioManager.Instance.Play3D(deathSound, transform.position, 1f, pitch);
         WeaponController.Instance.currentmaxAmmo += bulletValue;
         MoneyManager.Instance.AddMoney(moneyValue);
-        RisingEnvironment.Instance.BoostPlayer(playerBoostForce, transform.position);
+        RisingEnvironment.Instance.BoostPlayerDelayed(playerBoostForce, transform.position);
         //Destroy(gameObject);
         renderer.material = null;
         health = maxhealth;
@@ -211,12 +211,14 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
         AudioManager.Instance.Play3D(deathSound, transform.position, 1f, pitch);
         WeaponController.Instance.currentmaxAmmo += bulletValue;
         MoneyManager.Instance.AddMoney(moneyValue);
-        RisingEnvironment.Instance.BoostPlayer(playerBoostForce, transform.position);
+        RisingEnvironment.Instance.BoostPlayerDelayed(playerBoostForce, transform.position);
         //Destroy(gameObject);
         renderer.material = null;
         health = maxhealth;
         isbreaking = false;
     }
+
+    
 
     public void ResetCrate(float newstage)
     {

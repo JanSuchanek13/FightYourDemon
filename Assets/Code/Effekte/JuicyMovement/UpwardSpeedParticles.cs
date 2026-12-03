@@ -10,6 +10,7 @@ public class UpwardSpeedParticles : MonoBehaviour
     [Header("Geschwindigkeit (m/s nach oben)")]
     [SerializeField] private float minSpeed = 3f;
     [SerializeField] private float maxSpeed = 20f;
+    private bool wasMovingUp;
 
     [Header("Flügel (eigener Geschwindigkeitsbereich)")]
     [Tooltip("Ab dieser Aufwaertsgeschwindigkeit beginnen die Fluegel zu flattern")]
@@ -53,7 +54,17 @@ public class UpwardSpeedParticles : MonoBehaviour
 
         float upSpeed = playerBody.linearVelocity.y;
 
-        // --- Fluegel: eigener, niedrigerer Bereich ---
+        // --- Sofort-Sound beim Start der Aufwaertsbewegung ---
+        bool movingUp = upSpeed > 0.01f;
+        if (movingUp && !wasMovingUp)
+        {
+            AudioClip clip = PickClip();
+            if (clip != null) PlayClip(clip, volume * 3, 2);
+            nextPlayTime = Time.time + maxInterval;   // Timer neu setzen, damit kein Doppel-Sound
+        }
+        wasMovingUp = movingUp;
+
+        // --- Fluegel wie gehabt ---
         float wingT = Mathf.Clamp01((upSpeed - wingMinSpeed) / Mathf.Max(0.0001f, wingMaxSpeed - wingMinSpeed));
         if (wings != null) wings.SetFlapSpeed(wingT);
 
@@ -79,7 +90,7 @@ public class UpwardSpeedParticles : MonoBehaviour
                 if (now >= nextPlayTime)
                 {
                     AudioClip clip = PickClip();
-                    if (clip != null) PlayClip(clip, volume);
+                    if (clip != null) PlayClip(clip, volume, 1.4f);
                     nextPlayTime = now + Mathf.Lerp(maxInterval, minInterval, t);
                 }
             }
@@ -114,9 +125,9 @@ public class UpwardSpeedParticles : MonoBehaviour
     // HIER an deinen Manager anpassen
     // ------------------------------------------------------------------
 
-    private void PlayClip(AudioClip clip, float vol)
+    private void PlayClip(AudioClip clip, float vol, float pitch)
     {
         // Beispiel (Namen ersetzen):
-        AudioManager.Instance.Play2D(clip, vol);
+        AudioManager.Instance.Play2D(clip, vol, pitch);
     }
 }

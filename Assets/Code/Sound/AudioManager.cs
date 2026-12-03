@@ -68,10 +68,12 @@ public class AudioManager : MonoBehaviour
     }
 
     // --- 2D: Schuesse, allgemeine SFX ---
-    public void Play2D(AudioClip clip, float volume = 1f)
+    public void Play2D(AudioClip clip, float volume = 1f, float pitch = 1f)
     {
         if (clip == null) return;
+        _source2D.pitch = pitch;
         _source2D.PlayOneShot(clip, volume);
+        _source2D.pitch = 1f;   // zurueck fuer andere Sounds
     }
 
     // --- 2D: UI-Sounds (eigene Gruppe) ---

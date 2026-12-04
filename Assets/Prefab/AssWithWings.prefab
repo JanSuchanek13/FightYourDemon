@@ -144,7 +144,7 @@ MonoBehaviour:
   m_damage1: {fileID: 2100000, guid: 3b7039c8e7222c14c96162fe48f33fe7, type: 2}
   m_demon: {fileID: 0}
   m_red: {fileID: 2100000, guid: ed398d016a0b1424081fc772e6f15161, type: 2}
-  killPuffPrefab: {fileID: 490985382271906017, guid: e865d3cb978d82a43b1bf65918c72c6e, type: 3}
+  killPuffPrefab: {fileID: 8296997985408975536, guid: 51fef2c905806984bba08db6fa695c51, type: 3}
   killLootPrefab: {fileID: 4500610251428939324, guid: bf990af5b0b31b14d893f56659601676, type: 3}
 --- !u!1 &3439559080715063111
 GameObject:

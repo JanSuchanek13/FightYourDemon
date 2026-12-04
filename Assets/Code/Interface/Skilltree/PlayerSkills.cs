@@ -132,7 +132,7 @@ public class PlayerSkills
                 return SkillType.Demon_3;
 
             case SkillType.FullAuto:
-                return SkillType.Reload_1;
+                return SkillType.PiercingShot;
 
             case SkillType.FallMoney_1:
                 return SkillType.FlyingBoost_1;

@@ -77,6 +77,10 @@ PrefabInstance:
       propertyPath: killLootPrefab
       value: 
       objectReference: {fileID: 4500610251428939324, guid: bf990af5b0b31b14d893f56659601676, type: 3}
+    - target: {fileID: 3007311308242910510, guid: 67231885510e3574f87e891858d31992, type: 3}
+      propertyPath: killPuffPrefab
+      value: 
+      objectReference: {fileID: 8774075410129781828, guid: 91a6732bf8d242e429dcf5c20f016ff5, type: 3}
     - target: {fileID: 4578230122948426363, guid: 67231885510e3574f87e891858d31992, type: 3}
       propertyPath: m_Materials.Array.size
       value: 6

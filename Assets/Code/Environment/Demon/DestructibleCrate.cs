@@ -201,12 +201,13 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
         if (_demonClass == demonClass.OrbitDemon)
         {
             gameObject.SetActive(false);
+            ImpactEffectPool.Instance.Play(killPuffPrefab, transform.position, transform.rotation);
         }
         else
         {
             RisingEnvironment.Instance.NotifyDemonKilled(this.gameObject);
+            ImpactEffectPool.Instance.Play(killPerfectPuffPrefab, transform.position, transform.rotation);
         }
-        ImpactEffectPool.Instance.Play(killPerfectPuffPrefab, transform.position, transform.rotation);
         CameraShake.Instance.AddShake(camShake);
         AudioManager.Instance.Play3D(deathSound, transform.position, 1f, pitch);
         WeaponController.Instance.currentmaxAmmo += bulletValue;

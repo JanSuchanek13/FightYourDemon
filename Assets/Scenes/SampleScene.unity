@@ -49271,6 +49271,7 @@ MonoBehaviour:
   currentStage: 1
   distanceBoost: 0
   flyingBoost: 1
+  maxUpSpeed: 25
   DemonCount: 0
   BulletDemonCount: 0
   MoneyDemonCount: 0
@@ -49280,6 +49281,10 @@ MonoBehaviour:
   resetDelay: 1
   hitGroundSound: {fileID: 8300000, guid: 00dc4b75d81a5e048aced8d880acd011, type: 3}
   bossCount: 0
+  fasterFalling: 1
+  fallDelay: 5
+  fallAcceleration: 8
+  maxExtraFall: 80
   playerGround: {fileID: 1879326611}
   startNewSeconds: 10
   demonTypes:
@@ -53611,7 +53616,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1708438664
 Transform:
   m_ObjectHideFlags: 0

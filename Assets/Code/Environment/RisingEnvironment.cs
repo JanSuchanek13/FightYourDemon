@@ -22,6 +22,7 @@ public class RisingEnvironment : MonoBehaviour
 
     public float distanceBoost = 0;
     public float flyingBoost = 1;
+    [SerializeField] private float maxUpSpeed = 25f;
 
 
     [Header("Demon")]
@@ -42,6 +43,16 @@ public class RisingEnvironment : MonoBehaviour
 
     [Header("Boss")]
     public int bossCount;
+
+    [Header("FasterFalling")]
+    public bool fasterFalling;
+    [Tooltip("So lange faellt er ganz normal, bevor die Verstaerkung einsetzt")]
+    [SerializeField] private float fallDelay = 1f;
+    [Tooltip("Wie stark die Fall-Beschleunigung pro Sekunde Fallzeit zunimmt")]
+    [SerializeField] private float fallAcceleration = 8f;
+    [Tooltip("Maximale zusaetzliche Fallkraft")]
+    [SerializeField] private float maxExtraFall = 40f;
+    private float fallTime;
 
     [Header("Boden-Status")]
     [SerializeField] private FallDeathReload playerGround;   // vom Player
@@ -160,6 +171,11 @@ public class RisingEnvironment : MonoBehaviour
             if (!SpawnOne()) break;   // nichts gespawnt (Kontingent leer o. Vorrat leer)
             spawnedThisFrame++;
         }
+    }
+
+    private void FixedUpdate()
+    {
+        FasterFalling();
     }
 
     public void NotifyDemonKilled(GameObject demon)
@@ -400,7 +416,9 @@ public class RisingEnvironment : MonoBehaviour
                 break;
         }
 
-        
+        // Aufwaertsgeschwindigkeit deckeln
+        if (rb.linearVelocity.y > maxUpSpeed)
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, maxUpSpeed, rb.linearVelocity.z);
     }
 
     public void BoostPlayerDelayed(float playerBoostForce, Vector3 demonPos)
@@ -425,6 +443,26 @@ public class RisingEnvironment : MonoBehaviour
         if (_byClass.TryGetValue(demonClass, out var type))
             return type.spawnChance;
         return 0f;
+    }
+
+    private void FasterFalling()
+    {
+        if (rb.linearVelocity.y < 0f)   // faellt
+        {
+            fallTime += Time.fixedDeltaTime;
+
+            // erst nach der Verzoegerung verstaerken
+            if (fallTime > fallDelay)
+            {
+                float effectiveTime = fallTime - fallDelay;   // ab hier zaehlt die Zeit
+                float extra = Mathf.Min(effectiveTime * fallAcceleration, maxExtraFall);
+                rb.AddForce(Vector3.down * extra, ForceMode.Acceleration);
+            }
+        }
+        else
+        {
+            fallTime = 0f;   // zuruecksetzen, sobald er steigt
+        }
     }
 
     public void UpdateX()

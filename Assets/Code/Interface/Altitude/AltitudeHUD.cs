@@ -8,8 +8,8 @@ public class AltitudeHUD : MonoBehaviour
     public Transform player;
 
     private float record = 0;
-    private float altitudeCalc = 0.0033f;
-    private float goal = 300f;
+    private float altitudeCalc = 0.01f;
+    public float goal = 100f;
 
     [Header("UI")]
     public GameObject ui_altitude;

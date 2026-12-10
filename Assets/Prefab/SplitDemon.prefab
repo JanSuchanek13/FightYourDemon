@@ -486,6 +486,7 @@ MonoBehaviour:
   minSplits: 3
   maxSplits: 5
   splitRadius: 0.8
+  spawnInterval: 0.1
 --- !u!1 &4449176211447174222
 GameObject:
   m_ObjectHideFlags: 0

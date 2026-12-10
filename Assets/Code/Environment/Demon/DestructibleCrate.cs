@@ -172,10 +172,14 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
         {
             RisingEnvironment.Instance.NotifyDemonKilled(this.gameObject);
         }
+        if (bulletValue > 0)
+        {
+            //WeaponController.Instance.currentmaxAmmo += bulletValue;
+            BulletManager.Instance.AddBullet(bulletValue);
+        }
         ImpactEffectPool.Instance.Play(killPuffPrefab, transform.position, transform.rotation);
         CameraShake.Instance.AddShake(camShake);
         AudioManager.Instance.Play3D(deathSound, transform.position, 1f, pitch);
-        WeaponController.Instance.currentmaxAmmo += bulletValue;
         MoneyManager.Instance.AddMoney(moneyValue);
         RisingEnvironment.Instance.BoostPlayerDelayed(playerBoostForce, transform.position);
         //Destroy(gameObject);

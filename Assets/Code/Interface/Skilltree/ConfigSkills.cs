@@ -27,7 +27,7 @@ public class ConfigSkills : MonoBehaviour
     public int AmmoAdd_2_Price = 300;
     public string AmmoAdd_2_Name = "Add Ammo";
     public string AmmoAdd_2_Desc = "Increasing the Ammo";
-    public int AmmoAdd_2_Value = 50;
+    public int AmmoAdd_2_Value = 30;
 
     public int Reload_1_Price = 3;
     public string Reload_1_Name = "Reload";
@@ -87,7 +87,7 @@ public class ConfigSkills : MonoBehaviour
     public int FlyingBoost_1_Price = 15;
     public string FlyingBoost_1_Name = "Boost per Kill";
     public string FlyingBoost_1_Desc = "Additional boost when an enemy ist killed";
-    public float FlyingBoost_1_Value = 2f;
+    public float FlyingBoost_1_Value = 1f;
 
     public int Demon_3_Price = 300;
     public string Demon_3_Name = "Demon Spawnrate";

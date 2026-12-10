@@ -14,6 +14,7 @@ public class RisingEnvironment : MonoBehaviour
     public GameObject TopLevel;
     public GameObject BottomLevel;
     public float playerBoostFactor;
+    [SerializeField] private float maxUpSpeed = 25f;
     public List<GameObject> crates = new List<GameObject>();
 
     [Header("Height")]
@@ -22,7 +23,6 @@ public class RisingEnvironment : MonoBehaviour
 
     public float distanceBoost = 0;
     public float flyingBoost = 1;
-    [SerializeField] private float maxUpSpeed = 25f;
 
 
     [Header("Demon")]
@@ -393,9 +393,11 @@ public class RisingEnvironment : MonoBehaviour
 
     public void BoostPlayer(float playerBoostForce, Vector3 demonPos)
     {
+        /*
         // nur ein Runterfallen abfangen, vorhandenen Aufwaertsschwung behalten
         if (rb.linearVelocity.y < 0f)
             rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
+        */
 
         playerBoostForce += (Vector3.Distance(player.transform.position, demonPos) * 2) * distanceBoost; //Distance Boost addieren
         playerBoostForce = playerBoostForce * flyingBoost * playerBoostFactor; //Flying Boost multi
@@ -434,7 +436,10 @@ public class RisingEnvironment : MonoBehaviour
 
     public void StageBoost(float playerBoostForce)
     {
-        BoostPlayer(playerBoostForce, player.transform.position);
+        if(fallTime < fallDelay) //Nur Stage boost wenn man nicht im FastFalling ist
+        {
+            BoostPlayer(playerBoostForce, player.transform.position);
+        }
     }
 
     // Gibt die aktuelle Spawn-Wahrscheinlichkeit eines Dämon-Typs zurück (0 wenn nicht gefunden)
@@ -564,20 +569,24 @@ public class RisingEnvironment : MonoBehaviour
         UpdateDemonList();
     }
 
-    public void SpawnMiniDemon(Vector3 spawnPos)
+    public void SpawnMiniDemon(Vector3 spawnPos, Vector3 targetPos)
     {
         if (!_byClass.TryGetValue(DestructibleCrate.demonClass.MiniDemon, out var type))
             return;
-        if (type.pool.Count == 0) return;   // kein Vorrat -> nichts spawnen
+        if (type.pool.Count == 0) return;
 
         GameObject demon = type.pool.Dequeue();
-        demon.transform.position = spawnPos;
+        demon.transform.position = spawnPos;   // startet im Zentrum
 
         float stageF = float.Parse(heightStage.CurrentStage.stageName, System.Globalization.NumberStyles.Float);
         currentStage = (int)stageF;
 
         demon.SetActive(true);
         demon.GetComponent<DestructibleCrate>().ResetCrate(currentStage);
+
+        // Bewegung zum Ziel anstossen
+        var mover = demon.GetComponent<MiniDemonMove>();
+        if (mover != null) mover.MoveTo(targetPos);
 
         _active.Add(demon);
         _activeType[demon] = type;

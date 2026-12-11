@@ -4,7 +4,7 @@ using System.Collections;
 
 public class DestructibleCrate : MonoBehaviour, IDamageable
 {
-    public enum demonClass {Demon, MoneyDemon, ArcaneDemon, BulletDemon, OrbitDemon, BombDemon, SplitDemon, MiniDemon}
+    public enum demonClass {Demon, MoneyDemon, ArcaneDemon, BulletDemon, OrbitDemon, BombDemon, SplitDemon, MiniDemon, LightningDemon}
     public demonClass _demonClass;
 
     public float health;
@@ -156,6 +156,10 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
         {
             ImpactEffectPool.Instance.Play(killLootPrefab, transform.position, transform.rotation);
         }
+        if (_demonClass == demonClass.LightningDemon)
+        {
+            GetComponent<LightningStrike>().Strike(transform.position);
+        }
         if (_demonClass == demonClass.BombDemon)
         {
             GetComponent<ExplosionDamage>().Explode(transform.position);  
@@ -193,6 +197,10 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
         if (_demonClass != demonClass.ArcaneDemon)
         {
             ImpactEffectPool.Instance.Play(killLootPrefab, transform.position, transform.rotation);
+        }
+        if (_demonClass == demonClass.LightningDemon)
+        {
+            GetComponent<LightningStrike>().Strike(transform.position);
         }
         if (_demonClass == demonClass.BombDemon)
         {

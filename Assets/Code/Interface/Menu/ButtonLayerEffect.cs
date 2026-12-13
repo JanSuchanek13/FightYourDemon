@@ -21,6 +21,7 @@ public class ButtonLayerEffect : MonoBehaviour, IPointerEnterHandler, IPointerEx
 
     [Header("Hover-Spread")]
     [SerializeField] private float spreadSpeed = 10f;
+    [SerializeField] private AudioClip spreadSound;
 
     [Header("Parallax")]
     [Tooltip("Maximaler Parallax-Ausschlag in UI-Einheiten")]
@@ -66,6 +67,7 @@ public class ButtonLayerEffect : MonoBehaviour, IPointerEnterHandler, IPointerEx
     public void OnPointerEnter(PointerEventData e)
     {
         _hovered = true;
+        AudioManager.Instance.PlayUI(spreadSound,2);
         if (changeSprite)
         {
             SetSprite(hoverSprite);

@@ -7,6 +7,7 @@ public class PauseMenuController : MonoBehaviour
     [SerializeField] private Transform buttons;
     [SerializeField] private AudioSettings settings;
     [SerializeField] private GameObject settingsUI;
+    [SerializeField] private AudioClip buttonPress;
     private bool _isOpenSettings;
 
     [Header("Menue")]
@@ -21,16 +22,19 @@ public class PauseMenuController : MonoBehaviour
     {
         buttons.Find("Resume").GetComponent<Button_UI>().ClickFunc = () =>
         {
+            AudioManager.Instance.PlayUI(buttonPress,2);
             ToggleMenu();
         };
 
         buttons.Find("Settings").GetComponent<Button_UI>().ClickFunc = () =>
         {
+            AudioManager.Instance.PlayUI(buttonPress,2);
             OpenSettings();
         };
 
         buttons.Find("Main Menu").GetComponent<Button_UI>().ClickFunc = () =>
         {
+            AudioManager.Instance.PlayUI(buttonPress,2);
             LoadScene(0);
         };
 

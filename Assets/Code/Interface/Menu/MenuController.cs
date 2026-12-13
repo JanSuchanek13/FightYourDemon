@@ -6,22 +6,26 @@ public class MenuController : MonoBehaviour
 {
     [SerializeField] private Transform buttons;
     [SerializeField] private GameObject settingsUI;
+    [SerializeField] private AudioClip buttonPress;
     private bool _isOpenSettings;
 
     private void Awake()
     {
         buttons.Find("Start").GetComponent<Button_UI>().ClickFunc = () =>
         {
+            AudioManager.Instance.PlayUI(buttonPress, 2);
             LoadScene(1);
         };
 
         buttons.Find("Settings").GetComponent<Button_UI>().ClickFunc = () =>
         {
+            AudioManager.Instance.PlayUI(buttonPress, 2);
             OpenSettings();
         };
 
         buttons.Find("Quit").GetComponent<Button_UI>().ClickFunc = () =>
         {
+            AudioManager.Instance.PlayUI(buttonPress, 2);
             QuitGame();
         };
     }

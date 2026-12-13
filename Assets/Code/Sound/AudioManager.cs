@@ -20,6 +20,7 @@ public class AudioManager : MonoBehaviour
 
     // 2D-Quelle fuer Schuesse/UI
     private AudioSource _source2D;
+    private AudioSource _sourceUI;
     private AudioSource _sourceMusic;
 
     // 3D-Pool
@@ -45,6 +46,12 @@ public class AudioManager : MonoBehaviour
         _source2D.playOnAwake = false;
         _source2D.spatialBlend = 0f;          // 2D
         _source2D.outputAudioMixerGroup = sfxGroup;
+
+        // --- UI-Quelle ---
+        _sourceUI = gameObject.AddComponent<AudioSource>();
+        _sourceUI.playOnAwake = false;
+        _sourceUI.spatialBlend = 0f;          // 2D
+        _sourceUI.outputAudioMixerGroup = uiGroup;
 
         // --- eigene Music-Quelle ---
         _sourceMusic = gameObject.AddComponent<AudioSource>();
@@ -81,9 +88,9 @@ public class AudioManager : MonoBehaviour
     {
         if (clip == null) return;
         // UI laeuft kurz ueber eine temporaere Zuweisung der Gruppe
-        _source2D.outputAudioMixerGroup = uiGroup;
-        _source2D.PlayOneShot(clip, volume);
-        _source2D.outputAudioMixerGroup = sfxGroup; // zurueck auf SFX
+        _sourceUI.outputAudioMixerGroup = uiGroup;
+        _sourceUI.PlayOneShot(clip, volume);
+        //_sourceUI.outputAudioMixerGroup = sfxGroup; // zurueck auf SFX
     }
 
     // --- 3D: Treffer, Explosionen an einer Weltposition ---

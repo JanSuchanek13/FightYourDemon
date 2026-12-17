@@ -34,7 +34,8 @@ public class PlayerSkills
         Demon_3,
         SplitDemon_1,
         BombDemon_1,
-        FallMoney_1
+        FallMoney_1,
+        LightningDemon_1
     }
 
     private List<SkillType> unlockedSkillTypeList;
@@ -136,6 +137,9 @@ public class PlayerSkills
 
             case SkillType.FallMoney_1:
                 return SkillType.FlyingBoost_1;
+
+            case SkillType.LightningDemon_1:
+                return SkillType.Demon_1;
 
         }
         return SkillType.None;

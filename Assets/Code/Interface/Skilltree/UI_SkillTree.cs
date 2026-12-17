@@ -130,6 +130,10 @@ public class UI_SkillTree : MonoBehaviour
             new SkillUI { type = PlayerSkills.SkillType.FallMoney_1,
                 stat1 = () => "0 /Meter",
                 stat2 = () => "1 /Meter" },
+
+            new SkillUI { type = PlayerSkills.SkillType.LightningDemon_1,
+                stat1 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.LightningDemon) *prozentCalculationFactor + "%").ToString(),
+                stat2 = () => (RisingEnvironment.Instance.GetSpawnChance(DestructibleCrate.demonClass.LightningDemon) *prozentCalculationFactor + ConfigSkills.Instance.LightningDemon_1_Value *prozentCalculationFactor + "%").ToString() },
         };
 
         foreach (var s in skills)

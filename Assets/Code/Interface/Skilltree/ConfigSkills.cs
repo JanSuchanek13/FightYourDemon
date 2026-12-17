@@ -109,6 +109,11 @@ public class ConfigSkills : MonoBehaviour
     public string FallMoney_1_Desc = "Money for every meter you fall after the magazine is empty";
     public int FallMoney_1_Value = 99;
 
+    public int LightningDemon_1_Price = 150;
+    public string LightningDemon_1_Name = "Lightning Demon";
+    public string LightningDemon_1_Desc = "Increasing the Lightning Demon Spawnchance";
+    public float LightningDemon_1_Value = 0.05f;
+
 
     private void Awake()
     {
@@ -156,6 +161,7 @@ public class ConfigSkills : MonoBehaviour
             case PlayerSkills.SkillType.SplitDemon_1: return SplitDemon_1_Price;
             case PlayerSkills.SkillType.BombDemon_1: return BombDemon_1_Price;
             case PlayerSkills.SkillType.FallMoney_1: return FallMoney_1_Price;
+            case PlayerSkills.SkillType.LightningDemon_1: return LightningDemon_1_Price;
             default: return -1;
         }
     }
@@ -185,6 +191,7 @@ public class ConfigSkills : MonoBehaviour
             case PlayerSkills.SkillType.SplitDemon_1: return SplitDemon_1_Name;
             case PlayerSkills.SkillType.BombDemon_1: return BombDemon_1_Name;
             case PlayerSkills.SkillType.FallMoney_1: return FallMoney_1_Name;
+            case PlayerSkills.SkillType.LightningDemon_1: return LightningDemon_1_Name;
             default: return ("");
         }
     }
@@ -214,6 +221,7 @@ public class ConfigSkills : MonoBehaviour
             case PlayerSkills.SkillType.SplitDemon_1: return SplitDemon_1_Desc;
             case PlayerSkills.SkillType.BombDemon_1: return BombDemon_1_Desc;
             case PlayerSkills.SkillType.FallMoney_1: return FallMoney_1_Desc;
+            case PlayerSkills.SkillType.LightningDemon_1: return LightningDemon_1_Desc;
             default: return ("");
         }
     }

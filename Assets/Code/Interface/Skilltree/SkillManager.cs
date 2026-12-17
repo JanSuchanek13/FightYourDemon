@@ -83,6 +83,9 @@ public class SkillManager : MonoBehaviour
             case PlayerSkills.SkillType.FallMoney_1:
                 FallMoneyWhenEmpty.Instance.Activate();
                 break;
+            case PlayerSkills.SkillType.LightningDemon_1:
+                RisingEnvironment.Instance.AddSpawnChance(DestructibleCrate.demonClass.LightningDemon, ConfigSkills.Instance.LightningDemon_1_Value);
+                break;
         }
     }
 

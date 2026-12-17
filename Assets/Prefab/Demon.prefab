@@ -447,7 +447,7 @@ MonoBehaviour:
   killPuffPrefab: {fileID: 8774075410129781828, guid: dbb88d1516ed67b47a9a590e171e8813, type: 3}
   killPerfectPuffPrefab: {fileID: 8774075410129781828, guid: c5ed76e1571f2ee439bd446d0951fb93, type: 3}
   killLootPrefab: {fileID: 4500610251428939324, guid: 9a4e83f638d2a104da52ddc93941aaae, type: 3}
-  camShake: 0.2
+  camShake: 0.02
   deathSound: {fileID: 8300000, guid: ceb5b4f324b9c304d86b4fc6bf6a2870, type: 3}
   pitch: 0
 --- !u!114 &6168393089455789181
@@ -469,6 +469,7 @@ MonoBehaviour:
   scaleFirstChild: 1
   childScaleFactor: 1
   collider: {fileID: 3327278700629085471}
+  normalcolliderScale: 0
 --- !u!1 &4449176211447174222
 GameObject:
   m_ObjectHideFlags: 0

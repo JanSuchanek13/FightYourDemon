@@ -28,22 +28,24 @@ public class LightningStrike : MonoBehaviour
     {
         _hit.Clear();
 
-        // initiale Ziele: nach Distanz, mit leichter Zufallsstoerung
-        var near = GetDemonsInRadius(origin, initialRadius);
-        near.Sort((a, b) =>
-            (Vector3.SqrMagnitude(a.transform.position - origin) + Random.value * 4f)
-            .CompareTo(Vector3.SqrMagnitude(b.transform.position - origin) + Random.value * 4f));
+        // initiale Ziele: nach Distanz + fester Zufalls-Stoerung pro Dämon
+        var scored = new List<(Collider col, float score)>();
+        foreach (var col in GetDemonsInRadius(origin, initialRadius))
+        {
+            float dist = Vector3.SqrMagnitude(col.transform.position - origin);
+            scored.Add((col, dist + Random.value * 4f));   // Zufall EINMAL pro Dämon
+        }
+        scored.Sort((a, b) => a.score.CompareTo(b.score));  // stabil: score aendert sich nicht
 
         int taken = 0;
-        foreach (var col in near)
+        foreach (var entry in scored)
         {
             if (taken >= initialTargets) break;
 
+            var col = entry.col;
             Vector3 targetPos = col.transform.position;
             HitDemon(col);
             if (boltPool != null) boltPool.Spawn(origin, targetPos);
-
-            // von hier aus einzeln weiterspringen, Richtung = origin -> target
             Jump(targetPos, (targetPos - origin).normalized, maxJumps);
             taken++;
         }

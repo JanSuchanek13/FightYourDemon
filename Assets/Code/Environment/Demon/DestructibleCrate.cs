@@ -256,18 +256,33 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
                     case 1:
                         currentlyAssignedMaterials[1] = m_stage1; //Einzelnes Material wechseln
                         renderer.materials = currentlyAssignedMaterials;
+
+
+                        health = stage1health;
+                        moneyValue = stage1money;
                         break;
                     case 2:
                         currentlyAssignedMaterials[1] = m_stage2; //Einzelnes Material wechseln
                         renderer.materials = currentlyAssignedMaterials;
+
+
+                        health = stage1health * stage2healthMulti;
+                        moneyValue = stage1money * stage2money;
                         break;
                     case 3:
                         currentlyAssignedMaterials[1] = m_stage3; //Einzelnes Material wechseln
                         renderer.materials = currentlyAssignedMaterials;
+
+
+                        health = stage1health * stage3healthMulti;
+                        moneyValue = stage1money * stage3money;
                         break;
                     case 4:
                         currentlyAssignedMaterials[1] = m_stage4; //Einzelnes Material wechseln
                         renderer.materials = currentlyAssignedMaterials;
+
+                        health = stage1health * stage4healthMulti;
+                        moneyValue = stage1money * stage4money;
                         break;
                     default:
                         renderer.materials = currentlyAssignedMaterials;
@@ -294,26 +309,18 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
             {
                 case 1:
                     currentstage = newstage;
-                    health = stage1health;
-                    moneyValue = stage1money;
                     playerBoostForce = stage1BoostForce;
                     break;
                 case 2:
                     currentstage = newstage;
-                    health = stage1health * stage2healthMulti;
-                    moneyValue = stage1money * stage2money;
                     playerBoostForce = stage1BoostForce * stage2BoostForceMulti;
                     break;
                 case 3:
                     currentstage = newstage;
-                    health = stage1health * stage3healthMulti;
-                    moneyValue = stage1money * stage3money;
                     playerBoostForce = stage1BoostForce * stage3BoostForceMulti;
                     break;
                 case 4:
                     currentstage = newstage;
-                    health = stage1health * stage4healthMulti;
-                    moneyValue = stage1money * stage4money;
                     playerBoostForce = stage1BoostForce * stage4BoostForceMulti;
                     break;
                 default:

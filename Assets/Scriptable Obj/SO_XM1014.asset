@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: SO_XM1014
   m_EditorClassIdentifier: Assembly-CSharp::WeaponData
   weaponName: XM1014
+  price: 500
   fireMode: 0
   fireRate: 1
   pellets: 30

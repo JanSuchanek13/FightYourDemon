@@ -347,9 +347,6 @@ public class WeaponController : MonoBehaviour
     public void ChangeWeapon(WeaponData weapon)
     {
         weaponData = weapon;
-        ui_Weapon_Selection.SetActive(false);
-        CursorManager.HideCursor();
-        Cursor.lockState = CursorLockMode.Locked;
         SetUp();
     }
 

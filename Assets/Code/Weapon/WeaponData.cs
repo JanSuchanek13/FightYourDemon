@@ -11,6 +11,7 @@ public class WeaponData : ScriptableObject
 {
     [Header("General")]
     public string weaponName;
+    public int price;
     public FireMode fireMode;
     public float fireRate = 0.1f;
     public int pellets = 1;

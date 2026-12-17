@@ -483,14 +483,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca833f190e27aad4396c6b6d4be3e78d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LightningStrike
-  damage: 20
+  damage: 100
   demonLayers:
     serializedVersion: 2
     m_Bits: 4294967295
   initialTargets: 3
-  initialRadius: 6
+  initialRadius: 30
   maxJumps: 4
-  jumpRadius: 4
+  jumpRadius: 30
   directionBias: 0.6
   boltPool: {fileID: 0}
 --- !u!1 &4449176211447174222

@@ -4262,6 +4262,7 @@ GameObject:
   - component: {fileID: 134261053}
   - component: {fileID: 134261056}
   - component: {fileID: 134261057}
+  - component: {fileID: 134261058}
   m_Layer: 5
   m_Name: FullAuto
   m_TagString: Untagged
@@ -4322,6 +4323,45 @@ MonoBehaviour:
   hoverBehaviour_Move: 0
   hoverBehaviour_Move_Amount: {x: 0, y: 0}
   triggerMouseOutFuncOnClick: 0
+--- !u!114 &134261058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 134261052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36a537ef726295148bb9d08183fb65da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonLayerEffect
+  layers:
+  - element: {fileID: 991198050}
+    spreadOffset: {x: 0, y: 0}
+    parallaxFactor: 0
+    basePos: {x: 0, y: 0}
+  - element: {fileID: 1808996639}
+    spreadOffset: {x: 0, y: 0}
+    parallaxFactor: 0.2
+    basePos: {x: 0, y: 0}
+  - element: {fileID: 1028073243}
+    spreadOffset: {x: 20, y: 20}
+    parallaxFactor: 0.4
+    basePos: {x: 0, y: 0}
+  - element: {fileID: 508079202}
+    spreadOffset: {x: -20, y: 20}
+    parallaxFactor: 1.3
+    basePos: {x: 0, y: 0}
+  - element: {fileID: 628509125}
+    spreadOffset: {x: 20, y: -20}
+    parallaxFactor: 2
+    basePos: {x: 0, y: 0}
+  spreadSpeed: 10
+  spreadSound: {fileID: 0}
+  parallaxAmount: 15
+  parallaxSpeed: 1e-20
+  hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
+  changeSprite: 0
 --- !u!1001 &135864671
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23116,7 +23156,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8271e22c8a53c9e4396869c76a83afb3, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 155cb546b2a6fb642bdd041cc6c872ca, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23231,8 +23271,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 189.6945, y: -263.04486}
-  m_SizeDelta: {x: 379.389, y: 93.25}
+  m_AnchoredPosition: {x: 240.8399, y: -263.04486}
+  m_SizeDelta: {x: 481.68, y: 93.25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &599238258
 MonoBehaviour:
@@ -29794,6 +29834,18 @@ PrefabInstance:
       propertyPath: m_fontSize
       value: 40.25
       objectReference: {fileID: 0}
+    - target: {fileID: 3234369031948326146, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3646984303935891351, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4623060347955386335, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7196495595676992618, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
       propertyPath: m_LocalRotation.w
       value: 0.98385406
@@ -29825,6 +29877,14 @@ PrefabInstance:
     - target: {fileID: 7227262588914450494, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
       propertyPath: m_Name
       value: Start
+      objectReference: {fileID: 0}
+    - target: {fileID: 7227262588914450494, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8141413650675920025, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8434153234111228206, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
       propertyPath: m_Pivot.x
@@ -29921,6 +29981,10 @@ PrefabInstance:
     - target: {fileID: 8434153234111228206, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8549784274713402476, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -35210,7 +35274,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &964377833
 Transform:
   m_ObjectHideFlags: 0
@@ -36613,7 +36677,7 @@ GameObject:
   - component: {fileID: 1003036788}
   - component: {fileID: 1003036787}
   - component: {fileID: 1003036786}
-  m_Layer: 5
+  m_Layer: 0
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43446,7 +43510,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeController
   player: {fileID: 1879326608}
-  startHeight: 1000
+  startHeight: 9999999
   heightMultiplier: 2.1
   slowDownDuration: 1.2
   upgradeUI: {fileID: 642232060}
@@ -43524,11 +43588,11 @@ MonoBehaviour:
   MagazineMulti_1_Name: Magazine
   MagazineMulti_1_Desc: Increasing the Weapon Magazine
   MagazineMulti_1_Value: 1
-  AmmoAdd_1_Price: 15
+  AmmoAdd_1_Price: 10
   AmmoAdd_1_Name: Add Ammo
   AmmoAdd_1_Desc: Increasing the Ammo
   AmmoAdd_1_Value: 30
-  AmmoAdd_2_Price: 300
+  AmmoAdd_2_Price: 1000
   AmmoAdd_2_Name: Add Ammo
   AmmoAdd_2_Desc: Increasing the Ammo
   AmmoAdd_2_Value: 30
@@ -43540,7 +43604,7 @@ MonoBehaviour:
   FullAuto_Name: Full Auto
   FullAuto_Desc: Changing the Weapon Firetyp to FullAuto
   FullAuto_Value: 99
-  PiercingShot_Price: 100
+  PiercingShot_Price: 150
   PiercingShot_Name: Piercing Shot
   PiercingShot_Desc: Bullets pass through Demons and strike the targets behind it
   PiercingShot_Value: 99
@@ -43552,53 +43616,53 @@ MonoBehaviour:
   Demon_2_Name: Demon Spawnrate
   Demon_2_Desc: Increasing the Demon Spawnrate
   Demon_2_Value: 2
-  BulletDemon_1_Price: 500
-  BulletDemon_1_Name: Military Demon
-  BulletDemon_1_Desc: Increasing the Military Demon Spawnchance
+  BulletDemon_1_Price: 5000
+  BulletDemon_1_Name: Add Military Demon
+  BulletDemon_1_Desc: Drops Bullets
   BulletDemon_1_Value: 0.01
-  BulletDemon_2_Price: 1000
+  BulletDemon_2_Price: 20000
   BulletDemon_2_Name: Military Demon
   BulletDemon_2_Desc: Increasing the Military Demon Spawnchance
   BulletDemon_2_Value: 0.01
-  OrbitDemon_1_Price: 15
-  OrbitDemon_1_Name: Planet Demon
-  OrbitDemon_1_Desc: Increasing the Planet Demon Spawnchance
+  OrbitDemon_1_Price: 10
+  OrbitDemon_1_Name: Add Planet Demon
+  OrbitDemon_1_Desc: The center ist more valuable
   OrbitDemon_1_Value: 0.05
-  MoneyDemon_1_Price: 500
-  MoneyDemon_1_Name: Business Demon
-  MoneyDemon_1_Desc: Increasing the Business Demon Spawnchance
+  MoneyDemon_1_Price: 1000
+  MoneyDemon_1_Name: Add Business Demon
+  MoneyDemon_1_Desc: Drops a lot of Cash $
   MoneyDemon_1_Value: 0.01
   MoneyDemon_2_Price: 1000
   MoneyDemon_2_Name: Business Demon
   MoneyDemon_2_Desc: Increasing the Business Demon Spawnchance
   MoneyDemon_2_Value: 0.01
-  DistanceBoost_1_Price: 2000
+  DistanceBoost_1_Price: 5000
   DistanceBoost_1_Name: Boost by Distance
   DistanceBoost_1_Desc: Additional boost if the target is farther away
   DistanceBoost_1_Value: 0.1
-  FlyingBoost_1_Price: 15
+  FlyingBoost_1_Price: 10
   FlyingBoost_1_Name: Boost per Kill
-  FlyingBoost_1_Desc: Additional boost when an enemy ist killed
+  FlyingBoost_1_Desc: Additional boost when an enemy is killed
   FlyingBoost_1_Value: 1
-  Demon_3_Price: 300
+  Demon_3_Price: 1000
   Demon_3_Name: Demon Spawnrate
   Demon_3_Desc: Increasing the Demon Spawnrate
   Demon_3_Value: 10
-  SplitDemon_1_Price: 45
-  SplitDemon_1_Name: Split Demon
-  SplitDemon_1_Desc: Increasing the Split Demon Spawnchance
+  SplitDemon_1_Price: 150
+  SplitDemon_1_Name: Add Split Demon
+  SplitDemon_1_Desc: Splits into smaller Demons
   SplitDemon_1_Value: 0.05
-  BombDemon_1_Price: 1000
-  BombDemon_1_Name: Bomb Demon
-  BombDemon_1_Desc: Increasing the Bomb Demon Spawnchance
+  BombDemon_1_Price: 2000
+  BombDemon_1_Name: Add Bomb Demon
+  BombDemon_1_Desc: '] Highly explosive ]'
   BombDemon_1_Value: 0.05
-  FallMoney_1_Price: 150
+  FallMoney_1_Price: 500
   FallMoney_1_Name: Altitude Money
   FallMoney_1_Desc: Money for every meter you fall after the magazine is empty
   FallMoney_1_Value: 99
   LightningDemon_1_Price: 50
-  LightningDemon_1_Name: Lightning Demon
-  LightningDemon_1_Desc: Increasing the Lightning Demon Spawnchance
+  LightningDemon_1_Name: Add Lightning Demon
+  LightningDemon_1_Desc: ~ High voltage lightning chain ~
   LightningDemon_1_Value: 0.05
 --- !u!114 &1230062841
 MonoBehaviour:
@@ -43696,7 +43760,7 @@ MonoBehaviour:
         m_Calls: []
   - stageName: 2
     minHeight: 100
-    maxHeight: 500
+    maxHeight: 200
     onEnter:
       m_PersistentCalls:
         m_Calls:
@@ -43743,7 +43807,7 @@ MonoBehaviour:
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 500
+            m_IntArgument: 200
             m_FloatArgument: 15
             m_StringArgument: 46607A
             m_BoolArgument: 0
@@ -43789,7 +43853,7 @@ MonoBehaviour:
         m_Calls: []
   - stageName: 2,1
     minHeight: 110
-    maxHeight: 400
+    maxHeight: 200
     onEnter:
       m_PersistentCalls:
         m_Calls: []
@@ -43809,8 +43873,8 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - stageName: 2,2
-    minHeight: 200
-    maxHeight: 300
+    minHeight: 130
+    maxHeight: 190
     onEnter:
       m_PersistentCalls:
         m_Calls:
@@ -43830,8 +43894,8 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls: []
   - stageName: 3
-    minHeight: 500
-    maxHeight: 1000
+    minHeight: 200
+    maxHeight: 300
     onEnter:
       m_PersistentCalls:
         m_Calls:
@@ -43842,7 +43906,7 @@ MonoBehaviour:
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 1000
+            m_IntArgument: 300
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
@@ -43899,8 +43963,8 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls: []
   - stageName: 4
-    minHeight: 1000
-    maxHeight: 100000
+    minHeight: 300
+    maxHeight: 1000
     onEnter:
       m_PersistentCalls:
         m_Calls:
@@ -43911,7 +43975,7 @@ MonoBehaviour:
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 100000
+            m_IntArgument: 1000
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
@@ -43948,6 +44012,18 @@ MonoBehaviour:
             m_ObjectArgument: {fileID: 0}
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 2000
+            m_FloatArgument: 2
+            m_StringArgument: '#7f0b2e'
+            m_BoolArgument: 0
+          m_CallState: 2
+        - m_Target: {fileID: 847064416}
+          m_TargetAssemblyTypeName: StageBanner, Assembly-CSharp
+          m_MethodName: ShowStage
+          m_Mode: 3
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 4
             m_FloatArgument: 2
             m_StringArgument: '#7f0b2e'
             m_BoolArgument: 0
@@ -51538,6 +51614,9 @@ MonoBehaviour:
   BottomLevel: {fileID: 101636176}
   playerBoostFactor: 0.12
   maxUpSpeed: 5
+  stage2Boost: 0.9
+  stage3Boost: 0.2
+  stage4Boost: 0.01
   crates: []
   heightStage: {fileID: 1230062843}
   currentStage: 1

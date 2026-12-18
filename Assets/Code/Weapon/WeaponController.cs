@@ -226,7 +226,10 @@ public class WeaponController : MonoBehaviour
 
             // statt Instantiate: gepoolten Effekt an der Einschlagstelle abspielen
             Quaternion rot = Quaternion.LookRotation(hit.normal);
-            
+
+            if (hit.collider.TryGetComponent(out IShootable shootable)) //Shoot up Shop
+                shootable.OnShot(1);
+
             if (hit.collider.TryGetComponent(out IDamageable damageable))
             {
                 float dmg = (weaponData.damage + damageAdd) * damageMulti;//Brechnugn vom Schaden
@@ -290,6 +293,9 @@ public class WeaponController : MonoBehaviour
         foreach (RaycastHit hit in hits)
         {
             Quaternion rot = Quaternion.LookRotation(hit.normal);
+
+            if (hit.collider.TryGetComponent(out IShootable shootable)) //Shoot up Shop
+                shootable.OnShot(1);
 
             if (hit.collider.TryGetComponent(out IDamageable damageable))
             {

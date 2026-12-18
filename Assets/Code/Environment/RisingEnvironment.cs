@@ -15,6 +15,9 @@ public class RisingEnvironment : MonoBehaviour
     public GameObject BottomLevel;
     public float playerBoostFactor;
     [SerializeField] private float maxUpSpeed = 25f;
+    [SerializeField] private float stage2Boost;
+    [SerializeField] private float stage3Boost;
+    [SerializeField] private float stage4Boost;
     public List<GameObject> crates = new List<GameObject>();
 
     [Header("Height")]
@@ -406,13 +409,13 @@ public class RisingEnvironment : MonoBehaviour
         {
             case 1: rb.AddForce(Vector3.up * playerBoostForce, ForceMode.Impulse);
                 break;
-            case 2: rb.AddForce(Vector3.up * playerBoostForce *0.9f, ForceMode.Impulse);
+            case 2: rb.AddForce(Vector3.up * playerBoostForce *stage2Boost, ForceMode.Impulse);
                 break;
             case 3:
-                rb.AddForce(Vector3.up * playerBoostForce * 0.2f, ForceMode.Impulse);
+                rb.AddForce(Vector3.up * playerBoostForce * stage3Boost, ForceMode.Impulse);
                 break;
             case 4:
-                rb.AddForce(Vector3.up * playerBoostForce * 0.1f, ForceMode.Impulse);
+                rb.AddForce(Vector3.up * playerBoostForce * stage4Boost, ForceMode.Impulse);
                 break;
             default:
                 break;

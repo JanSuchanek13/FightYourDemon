@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ShootUpShop : MonoBehaviour, IDamageable
+public class ShootUpShop : MonoBehaviour, IShootable
 {
     public float health = 30f;
     public GameObject shopUI;
@@ -10,7 +10,7 @@ public class ShootUpShop : MonoBehaviour, IDamageable
     private bool isOpen;
 
 
-    public void TakeDamage(float damage)
+    public void OnShot(float damage)
     {
         health -= damage;
 
@@ -31,7 +31,7 @@ public class ShootUpShop : MonoBehaviour, IDamageable
         shopUI.SetActive(true);
         CursorManager.ShowCursor();
         Cursor.lockState = CursorLockMode.None;   // Lock aktiv aufheben
-        mouseLook.GetComponent<MouseLook>().enabled = false;
+        mouseLook.enabled = false;
     }
 
     public void ResumeGame()

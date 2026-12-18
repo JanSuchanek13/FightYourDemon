@@ -93,7 +93,7 @@ public class BossShooting : MonoBehaviour, IDamageable
         }
         ImpactEffectPool.Instance.Play(killPuffPrefab, transform.position, transform.rotation);
         WeaponController.Instance.currentmaxAmmo += bulletValue;
-        MoneyManager.Instance.AddMoney(moneyValue);
+        MoneyManager.Instance.AddMoney(moneyValue, true);
         RisingEnvironment.Instance.BoostPlayer(playerBoostForce, transform.position);
         //Destroy(gameObject);
         this.gameObject.active = false;

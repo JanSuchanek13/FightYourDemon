@@ -44,7 +44,7 @@ public class ConfigSkills : MonoBehaviour
     public string PiercingShot_Desc = "Bullets pass through Demons and strike the targets behind it";
     public int PiercingShot_Value = 99;
 
-    public int Demon_1_Price = 8;
+    public int Demon_1_Price = 5;
     public string Demon_1_Name = "Demon Spawnrate";
     public string Demon_1_Desc = "Increasing the Demon Spawnrate";
     public int Demon_1_Value = 1;
@@ -109,7 +109,7 @@ public class ConfigSkills : MonoBehaviour
     public string FallMoney_1_Desc = "Money for every meter you fall after the magazine is empty";
     public int FallMoney_1_Value = 99;
 
-    public int LightningDemon_1_Price = 150;
+    public int LightningDemon_1_Price = 50;
     public string LightningDemon_1_Name = "Lightning Demon";
     public string LightningDemon_1_Desc = "Increasing the Lightning Demon Spawnchance";
     public float LightningDemon_1_Value = 0.05f;

@@ -184,7 +184,7 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
         ImpactEffectPool.Instance.Play(killPuffPrefab, transform.position, transform.rotation);
         CameraShake.Instance.AddShake(camShake);
         AudioManager.Instance.Play3D(deathSound, transform.position, 1f, pitch);
-        MoneyManager.Instance.AddMoney(moneyValue);
+        MoneyManager.Instance.AddMoney(moneyValue, true);
         RisingEnvironment.Instance.BoostPlayerDelayed(playerBoostForce, transform.position);
         //Destroy(gameObject);
         renderer.material = null;
@@ -223,7 +223,7 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
         CameraShake.Instance.AddShake(camShake);
         AudioManager.Instance.Play3D(deathSound, transform.position, 1f, pitch);
         WeaponController.Instance.currentmaxAmmo += bulletValue;
-        MoneyManager.Instance.AddMoney(moneyValue);
+        MoneyManager.Instance.AddMoney(moneyValue, true);
         RisingEnvironment.Instance.BoostPlayerDelayed(playerBoostForce, transform.position);
         //Destroy(gameObject);
         renderer.material = null;
@@ -259,7 +259,6 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
 
 
                         health = stage1health;
-                        moneyValue = stage1money;
                         break;
                     case 2:
                         currentlyAssignedMaterials[1] = m_stage2; //Einzelnes Material wechseln
@@ -267,7 +266,6 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
 
 
                         health = stage1health * stage2healthMulti;
-                        moneyValue = stage1money * stage2money;
                         break;
                     case 3:
                         currentlyAssignedMaterials[1] = m_stage3; //Einzelnes Material wechseln
@@ -275,14 +273,12 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
 
 
                         health = stage1health * stage3healthMulti;
-                        moneyValue = stage1money * stage3money;
                         break;
                     case 4:
                         currentlyAssignedMaterials[1] = m_stage4; //Einzelnes Material wechseln
                         renderer.materials = currentlyAssignedMaterials;
 
                         health = stage1health * stage4healthMulti;
-                        moneyValue = stage1money * stage4money;
                         break;
                     default:
                         renderer.materials = currentlyAssignedMaterials;
@@ -310,18 +306,22 @@ public class DestructibleCrate : MonoBehaviour, IDamageable
                 case 1:
                     currentstage = newstage;
                     playerBoostForce = stage1BoostForce;
+                    moneyValue = stage1money;
                     break;
                 case 2:
                     currentstage = newstage;
                     playerBoostForce = stage1BoostForce * stage2BoostForceMulti;
+                    moneyValue = stage1money * stage2money;
                     break;
                 case 3:
                     currentstage = newstage;
                     playerBoostForce = stage1BoostForce * stage3BoostForceMulti;
+                    moneyValue = stage1money * stage3money;
                     break;
                 case 4:
                     currentstage = newstage;
                     playerBoostForce = stage1BoostForce * stage4BoostForceMulti;
+                    moneyValue = stage1money * stage4money;
                     break;
                 default:
                     currentstage = newstage;

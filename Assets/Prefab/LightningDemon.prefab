@@ -487,11 +487,11 @@ MonoBehaviour:
   demonLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  initialTargets: 3
-  initialRadius: 30
+  initialTargets: 2
+  initialRadius: 50
   maxJumps: 4
-  jumpRadius: 30
-  directionBias: 0.6
+  jumpRadius: 50
+  directionBias: 0
   boltPool: {fileID: 0}
 --- !u!1 &4449176211447174222
 GameObject:

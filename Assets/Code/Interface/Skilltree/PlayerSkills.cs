@@ -103,7 +103,7 @@ public class PlayerSkills
                 return SkillType.Demon_1;
 
             case SkillType.BulletDemon_1:
-                return SkillType.Demon_2;
+                return SkillType.Demon_3;
 
             case SkillType.BulletDemon_2:
                 return SkillType.BulletDemon_1;
@@ -112,7 +112,7 @@ public class PlayerSkills
                 return SkillType.Demon_1;
 
             case SkillType.SplitDemon_1:
-                return SkillType.Demon_1;
+                return SkillType.Demon_2;
 
             case SkillType.MoneyDemon_2:
                 return SkillType.MoneyDemon_1;

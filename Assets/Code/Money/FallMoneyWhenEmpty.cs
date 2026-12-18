@@ -54,7 +54,7 @@ public class FallMoneyWhenEmpty : MonoBehaviour
             {
                 int meters = Mathf.FloorToInt(fallAccumulator);
                 fallAccumulator -= meters;
-                MoneyManager.Instance.AddMoney(meters * moneyPerMeter);
+                MoneyManager.Instance.AddMoney(meters * moneyPerMeter, false);
             }
         }
         

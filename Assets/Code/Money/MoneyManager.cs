@@ -19,8 +19,9 @@ public class MoneyManager : MonoBehaviour
     private Vector3 _totalBaseScale;
     private readonly Queue<MoneyPopup> _pool = new Queue<MoneyPopup>();
     private readonly List<MoneyPopup> _active = new List<MoneyPopup>();
+    [SerializeField] private CrosshairMoneyPopup crosshairMoneyPopup;
 
-    public int Money => money;
+   public int Money => money;
 
     [Header("Money")]
     private int money = 0;
@@ -56,7 +57,7 @@ public class MoneyManager : MonoBehaviour
         return money;
     }
 
-    public void AddMoney(int amount)
+    public void AddMoney(int amount, bool kill)
     {
         money += amount;
 
@@ -66,6 +67,10 @@ public class MoneyManager : MonoBehaviour
         ui_money.transform.localScale = _totalBaseScale * popScale;
 
         SpawnPopup(amount);
+        if (kill)
+        {
+            crosshairMoneyPopup.Show(amount);
+        }
     }
 
     public bool SpendMoney(int amount)

@@ -119,6 +119,7 @@ public class WeaponController : MonoBehaviour
             ui_MaxAmmo.text = currentmaxAmmo.ToString();
             if (isReloading)
             {
+                AudioManager.Instance.Play2D(weaponData.reload2Sound, weaponData.shootVolume);
                 isReloading = false;
                 weaponAni.ReleaseSlide();
             }
@@ -152,6 +153,7 @@ public class WeaponController : MonoBehaviour
             }
 
             isReloading = true;
+            AudioManager.Instance.Play2D(weaponData.reloadSound, 2);
             ui_Ammo.text = "reloading";
             return;
         }
@@ -159,10 +161,17 @@ public class WeaponController : MonoBehaviour
 
     void TryShoot()
     {
-        if (Time.time < nextFireTime || currentAmmo <= 0)
+        if (Time.time < nextFireTime)
             return;
 
-        
+        if (currentAmmo <= 0)
+        {
+            AudioManager.Instance.Play2D(weaponData.emptyMagSound, weaponData.shootVolume);
+            return;
+        }
+            
+
+
         nextFireTime = Time.time + weaponData.fireRate;
         currentAmmo--;
 

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: SO_P9
   m_EditorClassIdentifier: Assembly-CSharp::WeaponData
   weaponName: P09
+  price: 0
   fireMode: 0
   fireRate: 0.2
   pellets: 1
@@ -33,4 +34,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: c769449f44950f4498f6fa7caceac0e7, type: 3}
   - {fileID: 8300000, guid: 8649b1e84755551468a1776e0ea39ff8, type: 3}
   lastShotSound: {fileID: 8300000, guid: 3ace678bef809084881e25bc3d5d5f3a, type: 3}
+  emptyMagSound: {fileID: 8300000, guid: 310550b3c1fdb0d4c982b51a543c73bf, type: 3}
+  reloadSound: {fileID: 8300000, guid: 6e7c114947fc216418444519cf66e73c, type: 3}
+  reload2Sound: {fileID: 8300000, guid: bdae44ac2e876a340bbc0e43a39dfb14, type: 3}
   shootVolume: 0.902

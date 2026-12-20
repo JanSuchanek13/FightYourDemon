@@ -146,6 +146,7 @@ MonoBehaviour:
   m_red: {fileID: 2100000, guid: ed398d016a0b1424081fc772e6f15161, type: 2}
   killPuffPrefab: {fileID: 8296997985408975536, guid: 51fef2c905806984bba08db6fa695c51, type: 3}
   killLootPrefab: {fileID: 4500610251428939324, guid: bf990af5b0b31b14d893f56659601676, type: 3}
+  killSound: {fileID: 8300000, guid: ce7a5f5b9dd73e54289f6e1a92f5fa7e, type: 3}
 --- !u!1 &3439559080715063111
 GameObject:
   m_ObjectHideFlags: 0

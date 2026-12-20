@@ -20,6 +20,7 @@ public class BossShooting : MonoBehaviour, IDamageable
     public Material m_red;
     [SerializeField] private ParticleSystem killPuffPrefab;
     [SerializeField] private ParticleSystem killLootPrefab;
+    [SerializeField] private AudioClip killSound;
 
 
     [Header("WeakPoints")]
@@ -92,6 +93,7 @@ public class BossShooting : MonoBehaviour, IDamageable
             ImpactEffectPool.Instance.Play(killLootPrefab, transform.position, transform.rotation);
         }
         ImpactEffectPool.Instance.Play(killPuffPrefab, transform.position, transform.rotation);
+        AudioManager.Instance.Play3D(killSound, transform.position, 2, 1);
         WeaponController.Instance.currentmaxAmmo += bulletValue;
         MoneyManager.Instance.AddMoney(moneyValue, true);
         RisingEnvironment.Instance.BoostPlayer(playerBoostForce, transform.position);

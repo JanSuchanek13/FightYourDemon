@@ -34,7 +34,7 @@ public class HornShooting : MonoBehaviour, IDamageable
     void Break()
     {
         MoneyManager.Instance.AddHorns(hornValue);
-        BoostPlayer();
+        //BoostPlayer();
         health = maxhealth;
         GetComponent<Rigidbody>().isKinematic = false;
     }

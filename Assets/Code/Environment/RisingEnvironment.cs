@@ -43,6 +43,8 @@ public class RisingEnvironment : MonoBehaviour
 
     [Header("Sounds")]
     public AudioClip hitGroundSound;
+    public AudioClip slurpSound;
+    private float slurpTime;
 
     [Header("Boss")]
     public int bossCount;
@@ -73,6 +75,7 @@ public class RisingEnvironment : MonoBehaviour
     public float spawnRate = 0.5f;
     [Tooltip("Max. Spawns pro Frame (gegen Nachhol-Bursts bei Framedrops)")]
     public int maxSpawnsPerFrame = 3;
+    public Transform firstDemonSpawnPoint;
 
     private float _spawnTimer;
     private DemonType _normalType;
@@ -149,6 +152,7 @@ public class RisingEnvironment : MonoBehaviour
         {
             // gerade abgehoben -> Deckel weg, normale Rate
             _spawnBudget = -1f;   // unbegrenzt
+            Activate(_normalType, firstDemonSpawnPoint.position);
         }
         _wasGrounded = grounded;
 
@@ -433,7 +437,13 @@ public class RisingEnvironment : MonoBehaviour
 
     private IEnumerator BoostDelayedRoutine(float playerBoostForce, Vector3 demonPos)
     {
-        yield return new WaitForSeconds(1.5f);
+        yield return new WaitForSeconds(1.2f);
+        if (Time.time >= slurpTime)
+        {
+            AudioManager.Instance.Play2D(slurpSound, 0.2f, 1);
+            slurpTime = Time.time + 3f;
+        }
+        yield return new WaitForSeconds(0.3f);
         BoostPlayer(playerBoostForce, demonPos);
     }
 

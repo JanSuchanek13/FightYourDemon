@@ -512,7 +512,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -3287,7 +3287,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -3478,7 +3478,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -4357,7 +4357,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -7564,7 +7564,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -12729,7 +12729,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -15447,7 +15447,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -20126,6 +20126,37 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 8434153234111228206, guid: 4ad935d5d07f6c341ae3e33f4cfd40d2, type: 3}
   m_PrefabInstance: {fileID: 889081279}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &495188015
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 495188016}
+  m_Layer: 0
+  m_Name: FirstDemonSpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &495188016
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 495188015}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 25.6, z: 27.11}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1879326608}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &498368113
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -24627,7 +24658,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -26227,7 +26258,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -28032,7 +28063,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -31473,7 +31504,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -34711,7 +34742,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -37080,7 +37111,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -37941,7 +37972,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -40615,7 +40646,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -44410,7 +44441,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -51630,6 +51661,7 @@ MonoBehaviour:
   SpawnPrefab: {fileID: 8348611668659411661, guid: db0e353eda9ee3f4b8c780c3bb8bbaa3, type: 3}
   resetDelay: 1
   hitGroundSound: {fileID: 8300000, guid: 00dc4b75d81a5e048aced8d880acd011, type: 3}
+  slurpSound: {fileID: 8300000, guid: 664f0f7dbc6bf264ca1bd1bbc4b06f1d, type: 3}
   bossCount: 0
   fasterFalling: 1
   fallDelay: 5
@@ -51680,6 +51712,7 @@ MonoBehaviour:
     spawnChance: 0
   spawnRate: 0.5
   maxSpawnsPerFrame: 3
+  firstDemonSpawnPoint: {fileID: 495188016}
 --- !u!1 &1538924894
 GameObject:
   m_ObjectHideFlags: 0
@@ -58399,6 +58432,7 @@ MonoBehaviour:
     - {fileID: 1019861465}
   hoverBackground: {fileID: 21300000, guid: fd78615aaba247a4f83e5f51a6bb3b66, type: 3}
   hoverBackground1: {fileID: 21300000, guid: 776d3397f517316419784beabd4f8f20, type: 3}
+  buySkillSound: {fileID: 8300000, guid: 6ef0feb09754fe64f8a20d355e209992, type: 3}
 --- !u!114 &1771841564
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59489,7 +59523,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -60608,7 +60642,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -61224,9 +61258,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ComboCounter
   comboText: {fileID: 1740914930}
   canvasGroup: {fileID: 1740914932}
-  comboTimeout: 0.5
+  comboTimeout: 0.8
   showFromCombo: 2
-  fadeDuration: 1.2
+  fadeDuration: 0.8
   popScale: 1.4
   popReturnSpeed: 8
   comboGradient:
@@ -61573,7 +61607,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -61844,6 +61878,7 @@ Transform:
   - {fileID: 987842252}
   - {fileID: 101636177}
   - {fileID: 1716723930}
+  - {fileID: 495188016}
   - {fileID: 1925952737}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -65262,7 +65297,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -65533,7 +65568,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}
@@ -65692,7 +65727,7 @@ MonoBehaviour:
     parallaxFactor: 2
     basePos: {x: 0, y: 0}
   spreadSpeed: 10
-  spreadSound: {fileID: 0}
+  spreadSound: {fileID: 8300000, guid: f46fe8685b150dc468ea36a43363a084, type: 3}
   parallaxAmount: 15
   parallaxSpeed: 1e-20
   hoverSprite: {fileID: 21300000, guid: 19a09d5521ae4004a916f3542d343cce, type: 3}

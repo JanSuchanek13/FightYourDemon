@@ -234,7 +234,6 @@ public class ConfigSkills : MonoBehaviour
 
         if (MoneyManager.Instance.GetMoney() >= price)
         {
-            MoneyManager.Instance.SpendMoney(price);
             return true;
         }
         return false;

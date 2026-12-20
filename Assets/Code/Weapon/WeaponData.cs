@@ -40,5 +40,8 @@ public class WeaponData : ScriptableObject
     [Header("Sound")]
     public AudioClip[] clips = new AudioClip[4];
     public AudioClip lastShotSound;
+    public AudioClip emptyMagSound;
+    public AudioClip reloadSound;
+    public AudioClip reload2Sound;
     [Range(0f, 1f)] public float shootVolume = 1f;
 }

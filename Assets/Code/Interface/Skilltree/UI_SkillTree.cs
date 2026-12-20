@@ -34,6 +34,8 @@ public class UI_SkillTree : MonoBehaviour
     [SerializeField] private Sprite hoverBackground;
     [SerializeField] private Sprite hoverBackground1;
 
+    [SerializeField] private AudioClip buySkillSound;
+
     private class SkillUI
     {
         public PlayerSkills.SkillType type;
@@ -509,7 +511,13 @@ public class UI_SkillTree : MonoBehaviour
         btn.ClickFunc = () =>
         {
             if (!playerSkills.IsSkillUnlocked(s.type))
+            {
+                if (ConfigSkills.Instance.CanBuy(s.type))
+                {
+                    AudioManager.Instance.Play2D(buySkillSound, 1, 1);
+                }
                 playerSkills.TryUnlockSkill(s.type);
+            }
         };
 
         // Hover

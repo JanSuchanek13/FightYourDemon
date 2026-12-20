@@ -19,13 +19,15 @@ public class LightningStrike : MonoBehaviour
     [Tooltip("0 = egal wohin, 1 = strikt geradeaus")]
     [Range(0f, 1f)] [SerializeField] private float directionBias = 0.6f;
 
-    [Header("Optik")]
+    [Header("Juice")]
     [SerializeField] private LightningBoltPool boltPool;
+    [SerializeField] private AudioClip lightingSound;
 
     private readonly HashSet<GameObject> _hit = new HashSet<GameObject>();
 
     public void Strike(Vector3 origin)
     {
+        AudioManager.Instance.Play3D(lightingSound, transform.position, 1, 1);
         _hit.Clear();
 
         // initiale Ziele: nach Distanz + fester Zufalls-Stoerung pro Dämon

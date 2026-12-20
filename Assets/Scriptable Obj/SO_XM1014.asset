@@ -34,4 +34,6 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   lastShotSound: {fileID: 8300000, guid: 3ace678bef809084881e25bc3d5d5f3a, type: 3}
+  emptyMagSound: {fileID: 8300000, guid: 310550b3c1fdb0d4c982b51a543c73bf, type: 3}
+  reloadSound: {fileID: 8300000, guid: 6e7c114947fc216418444519cf66e73c, type: 3}
   shootVolume: 1

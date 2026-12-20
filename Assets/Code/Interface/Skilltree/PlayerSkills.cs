@@ -1,7 +1,8 @@
-using UnityEngine;
+using System;
 using System.Collections;
 using System.Collections.Generic;
-using System;
+using System.Diagnostics;
+using UnityEngine;
 
 public class PlayerSkills
 {
@@ -49,6 +50,7 @@ public class PlayerSkills
     {
         if (!IsSkillUnlocked(skillType))
         {
+            MoneyManager.Instance.SpendMoney(ConfigSkills.Instance.GetPrice(skillType));
             unlockedSkillTypeList.Add(skillType);
             OnSkillUnlocked?.Invoke(this, new OnSkillUnlockedEventArgs { skilltype = skillType });
         }

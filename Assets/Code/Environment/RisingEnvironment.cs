@@ -437,13 +437,13 @@ public class RisingEnvironment : MonoBehaviour
 
     private IEnumerator BoostDelayedRoutine(float playerBoostForce, Vector3 demonPos)
     {
-        yield return new WaitForSeconds(1.2f);
+        yield return new WaitForSeconds(1.3f);
         if (Time.time >= slurpTime)
         {
             AudioManager.Instance.Play2D(slurpSound, 0.2f, 1);
             slurpTime = Time.time + 3f;
         }
-        yield return new WaitForSeconds(0.3f);
+        yield return new WaitForSeconds(0.2f);
         BoostPlayer(playerBoostForce, demonPos);
     }
 

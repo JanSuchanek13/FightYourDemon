@@ -35,6 +35,7 @@ public class WeaponController : MonoBehaviour
     private const float HitEffectOffset = 0.6f;
     [SerializeField] private BulletTrailPool trailPool;
     [SerializeField] private Transform muzzle;
+    private float fullAutoShootSoundStopper;
 
     [Header("UI")]
     public TMPro.TextMeshProUGUI ui_Ammo;
@@ -166,7 +167,19 @@ public class WeaponController : MonoBehaviour
 
         if (currentAmmo <= 0)
         {
-            AudioManager.Instance.Play2D(weaponData.emptyMagSound, weaponData.shootVolume);
+            if (CanUseFullAuto()) //Empty Mag Sound soll bei Full Auto nicht zu oft gespeilt werden
+            {
+                if (Time.time >= fullAutoShootSoundStopper)
+                {
+                    AudioManager.Instance.Play2D(weaponData.emptyMagSound, weaponData.shootVolume);
+                }
+                fullAutoShootSoundStopper = Time.time + 0.01f;
+            }
+            else
+            {
+                AudioManager.Instance.Play2D(weaponData.emptyMagSound, weaponData.shootVolume);
+            }
+            
             return;
         }
             
@@ -184,6 +197,9 @@ public class WeaponController : MonoBehaviour
         if (currentAmmo <= 0)
         {
             AudioManager.Instance.Play2D(weaponData.lastShotSound, weaponData.shootVolume);
+            
+
+
             weaponAni.LockSlideBack();
         }
         else

@@ -514,7 +514,7 @@ public class UI_SkillTree : MonoBehaviour
             {
                 if (ConfigSkills.Instance.CanBuy(s.type))
                 {
-                    AudioManager.Instance.Play2D(buySkillSound, 1, 1);
+                    AudioManager.Instance.PlayUI(buySkillSound, 1);
                 }
                 playerSkills.TryUnlockSkill(s.type);
             }
